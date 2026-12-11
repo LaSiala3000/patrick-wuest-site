@@ -300,12 +300,10 @@ a:focus-visible {
   background: var(--paper);
 }
 
-.reading-content,
-.reading-intro {
+.reading-content {
   max-width: 63ch;
 }
 
-.reading-intro,
 .prose .lead {
   margin-bottom: 2rem;
   font-size: clamp(1.3rem, 2.4vw, 2rem);
@@ -317,10 +315,6 @@ a:focus-visible {
 
 .prose p + p {
   margin-top: 1rem;
-}
-
-.prose .profile-link {
-  margin-top: 1.8rem;
 }
 
 .text-link {
@@ -342,6 +336,15 @@ a:focus-visible {
   padding-bottom: 0;
 }
 
+.entry-list .entry {
+  padding-block: clamp(1.05rem, 2vw, 1.5rem);
+}
+
+.entry-list .entry:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
 .entry-body {
   max-width: 67ch;
 }
@@ -360,13 +363,13 @@ a:focus-visible {
   line-height: 1.35;
 }
 
-.entry-body ul {
-  margin-block: 0.9rem 0.95rem;
-  padding-inline-start: 1.15rem;
+.role + p {
+  margin-top: 0.55rem;
 }
 
-.entry-body li + li {
-  margin-top: 0.45rem;
+.entry-list .text-link {
+  display: inline-block;
+  margin-top: 0.35rem;
 }
 
 .credentials p + p {
@@ -406,20 +409,8 @@ a:focus-visible {
   border-top-color: var(--ink);
 }
 
-.project-deck {
-  margin-top: 0.6rem;
-  color: var(--muted);
-  font-size: 1.12rem;
-  line-height: 1.4;
-}
-
-.project h3 {
-  margin-top: 1.2rem;
-  font-size: 1rem;
-}
-
-.project h3 + p {
-  margin-top: 0.25rem;
+.project h2 + p {
+  margin-top: 0.65rem;
 }
 
 @media (min-width: 48.01rem) {
